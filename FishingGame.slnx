@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="DataDomain/DataDomain.csproj" />
+  <Project Path="LogicLayer/LogicLayer.csproj" />
+  <Project Path="PresentationLayer/PresentationLayer.csproj" />
+</Solution>
